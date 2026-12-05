@@ -15,6 +15,6 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "gray-matter": "^4.0.3",
     "html-validate": "^10.7.0",
-    "pa11y": "^9.1.0"
+    "pa11y": "^9.1.1"
   }
 }
