@@ -71,8 +71,9 @@
     }
 }
 
-/* Map semantic tokens onto Pico's variables */
-:root {
+/* Map semantic tokens onto Pico's variables.
+   The selector specificity matches Pico's own (may change later). */
+:root:not([data-theme]) {
     --pico-primary: var(--accent);
     --pico-primary-hover: var(--accent-hover);
     --pico-primary-focus: var(--accent-focus);
