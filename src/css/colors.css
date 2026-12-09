@@ -1,4 +1,4 @@
-/* Color system: primitives, semantic tokens, Pico mapping */
+/* Color system: primitives and semantic tokens */
 
 /* Primitives — the only place raw color values appear */
 :root {
@@ -100,23 +100,4 @@
 
         --heading: var(--teal-300);
     }
-}
-
-/* Map semantic tokens onto Pico's variables.
-   The selector specificity matches Pico's own (may change later). */
-:root:not([data-theme]) {
-    --pico-background-color: var(--surface);
-    --pico-card-background-color: var(--surface-raised);
-    --pico-color: var(--text);
-    --pico-muted-border-color: var(--border);
-    --pico-code-background-color: var(--code-bg);
-    --pico-code-color: var(--code-fg);
-    --pico-text-selection-color: var(--selection);
-
-    --pico-primary: var(--accent);
-    --pico-primary-hover: var(--accent-hover);
-    --pico-primary-focus: var(--accent-focus);
-    --pico-primary-background: var(--accent-bg);
-    --pico-primary-hover-background: var(--accent-bg-hover);
-    --pico-primary-inverse: var(--accent-fg);
 }
