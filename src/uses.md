@@ -13,8 +13,9 @@ This site runs on:
 - [Markdown](https://commonmark.org/) — content authoring
 - [Nunjucks](https://mozilla.github.io/nunjucks/) — templating
 - [Pa11y](https://pa11y.org) — accessibility helper
-- [Pico CSS](https://picocss.com/) — lightweight CSS framework
 - [Prism](https://prismjs.com/) — syntax highlighting for code snippets
 
+The styles are hand-written CSS, with no framework.
+The basic typography is inspired by [Pico CSS](https://picocss.com/).
 The site ships zero client-side JavaScript.
 Light and dark modes follow your system preference.
