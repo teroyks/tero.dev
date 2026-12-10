@@ -1,0 +1,259 @@
+/*!
+* @preserve
+* MonoLisa 3.001
+* This font is subject to a EULA. A user-licence can be acquired at:
+*   https://www.monolisa.dev/license
+* © 2026 FaceType Foundry. All Rights Reserved.
+*/
+
+@font-face {
+  src: url(0-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+0020-007F;
+}
+
+@font-face {
+  src: url(1-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+0020-007F;
+}
+
+@font-face {
+  src: url(2-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+0080-00FF;
+}
+
+@font-face {
+  src: url(3-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+0080-00FF;
+}
+
+@font-face {
+  src: url(4-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+0100-017F;
+}
+
+@font-face {
+  src: url(5-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+0100-017F;
+}
+
+@font-face {
+  src: url(6-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+1E00-1EFF;
+}
+
+@font-face {
+  src: url(7-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+1E00-1EFF;
+}
+
+@font-face {
+  src: url(8-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+0180-024F;
+}
+
+@font-face {
+  src: url(9-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+0180-024F;
+}
+
+@font-face {
+  src: url(10-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+0370-03FF;
+}
+
+@font-face {
+  src: url(11-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+0370-03FF;
+}
+
+@font-face {
+  src: url(12-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+2000-206F;
+}
+
+@font-face {
+  src: url(13-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+2000-206F;
+}
+
+@font-face {
+  src: url(14-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+2700-27BF;
+}
+
+@font-face {
+  src: url(15-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+2700-27BF;
+}
+
+@font-face {
+  src: url(16-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+2300-23FF;
+}
+
+@font-face {
+  src: url(17-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+2300-23FF;
+}
+
+@font-face {
+  src: url(18-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+2100-214F;
+}
+
+@font-face {
+  src: url(19-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+2100-214F;
+}
+
+@font-face {
+  src: url(20-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+2190-21FF;
+}
+
+@font-face {
+  src: url(21-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+2190-21FF;
+}
+
+@font-face {
+  src: url(22-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+20A0-20CF;
+}
+
+@font-face {
+  src: url(23-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+20A0-20CF;
+}
+
+@font-face {
+  src: url(24-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+2200-22FF;
+}
+
+@font-face {
+  src: url(25-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+2200-22FF;
+}
+
+@font-face {
+  src: url(26-MonoLisaCode-normal.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: normal;
+  unicode-range: U+02B0-02FF;
+}
+
+@font-face {
+  src: url(27-MonoLisaCode-italic.woff2) format("woff2");
+  font-family: MonoLisaCode;
+  font-display: swap;
+  font-weight: 1 900;
+  font-style: italic;
+  unicode-range: U+02B0-02FF;
+}
