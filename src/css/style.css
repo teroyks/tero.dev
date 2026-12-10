@@ -1,9 +1,9 @@
 /* Site styles: layout, header, footer and post listings */
 
-/* content-box: the 65ch measure is the text width, padding goes outside it */
+/* content-box: the 60ch measure is the text width, padding goes outside it */
 body {
     box-sizing: content-box;
-    max-width: 65ch;
+    max-width: 60ch;
     margin-inline: auto;
 }
 
