@@ -11,6 +11,7 @@ This site runs on:
 - [JSON Feed](https://www.jsonfeed.org/) — syndication
 - [just](https://just.systems/) — command runner
 - [Markdown](https://commonmark.org/) — content authoring
+- [MonoLisa](https://www.monolisa.dev/) — fonts for text and code
 - [Nunjucks](https://mozilla.github.io/nunjucks/) — templating
 - [Pa11y](https://pa11y.org) — accessibility helper
 - [Prism](https://prismjs.com/) — syntax highlighting for code snippets
