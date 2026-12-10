@@ -8,14 +8,14 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
-  <header class="container">
+  <header>
     {% include "components/nav.njk" %}
   </header>
-  <main class="container">
+  <main>
     <h1>{{ title }}</h1>
     {{ content | safe }}
   </main>
-  <footer class="container">
+  <footer>
     <small>&copy; {{ site.author }}</small>
   </footer>
 </body>
