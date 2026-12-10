@@ -89,20 +89,21 @@ samp {
 }
 
 code {
-    padding: 0.125em 0.25em;
+    padding: 0.1em 0.3em;
     border-radius: 0.25rem;
     background-color: var(--code-bg);
     color: var(--code-fg);
 }
 
 pre {
-    padding: 1rem;
+    padding: 0.75rem 1rem;
     overflow-x: auto;
     border-radius: 0.25rem;
 }
 
 pre code {
     padding: 0;
+    font-size: inherit;
 }
 
 blockquote {
