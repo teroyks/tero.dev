@@ -32,7 +32,6 @@ code[class*="language-"],
 pre[class*="language-"] {
     color: var(--syn-text);
     background: var(--syn-bg);
-    font-size: 0.9em;
 }
 
 .token.comment,
