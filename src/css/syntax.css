@@ -1,29 +1,29 @@
-/* Syntax highlighting colors */
+/* Syntax highlighting */
 :root {
     --syn-text: var(--teal-800);
     --syn-bg: var(--slate-100);
-    --syn-comment: var(--slate-500);
     --syn-punctuation: var(--slate-600);
-    --syn-keyword: var(--purple-600);
-    --syn-string: var(--green-600);
-    --syn-number: var(--blue-700);
-    --syn-function: var(--red-600);
-    --syn-operator: var(--amber-700);
-    --syn-variable: var(--amber-500);
+    --syn-comment: var(--yellow-800);
+    --syn-comment-bg: var(--yellow-100);
+    --syn-string: var(--green-800);
+    --syn-string-bg: var(--green-100);
+    --syn-constant: var(--purple-600);
+    --syn-definition: var(--blue-800);
+    --syn-definition-bg: var(--blue-100);
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
         --syn-text: var(--slate-200);
         --syn-bg: var(--teal-950);
-        --syn-comment: var(--slate-400);
         --syn-punctuation: var(--slate-300);
-        --syn-keyword: var(--purple-300);
+        --syn-comment: var(--yellow-300);
+        --syn-comment-bg: transparent;
         --syn-string: var(--green-300);
-        --syn-number: var(--blue-400);
-        --syn-function: var(--red-300);
-        --syn-operator: var(--amber-300);
-        --syn-variable: var(--amber-200);
+        --syn-string-bg: transparent;
+        --syn-constant: var(--purple-400);
+        --syn-definition: var(--blue-500);
+        --syn-definition-bg: transparent;
     }
 }
 
@@ -34,40 +34,35 @@ pre[class*="language-"] {
     background: var(--syn-bg);
 }
 
+.token.punctuation { color: var(--syn-punctuation); }
+
 .token.comment,
 .token.prolog,
 .token.doctype,
 .token.cdata {
     color: var(--syn-comment);
-    font-style: italic;
+    background: var(--syn-comment-bg);
 }
 
-.token.punctuation { color: var(--syn-punctuation); }
-
-.token.property,
-.token.tag,
-.token.boolean,
-.token.number,
-.token.constant,
-.token.symbol { color: var(--syn-number); }
-
-.token.selector,
-.token.attr-name,
 .token.string,
 .token.char,
-.token.builtin { color: var(--syn-string); }
-
-.token.operator,
-.token.entity,
-.token.url { color: var(--syn-operator); }
-
-.token.atrule,
-.token.attr-value,
-.token.keyword { color: var(--syn-keyword); }
-
-.token.function,
-.token.class-name { color: var(--syn-function); }
-
 .token.regex,
-.token.important,
-.token.variable { color: var(--syn-variable); }
+.token.attr-value {
+    color: var(--syn-string);
+    background: var(--syn-string-bg);
+}
+
+.token.number,
+.token.boolean,
+.token.constant,
+.token.symbol { color: var(--syn-constant); }
+
+/* Declarations only: Prism's .function also matches calls */
+.token.function-variable,
+.token.function-name,
+.token.assign-left,
+.token.for-or-select,
+.language-python .token.function {
+    color: var(--syn-definition);
+    background: var(--syn-definition-bg);
+}

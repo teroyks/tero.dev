@@ -18,5 +18,7 @@ This site runs on:
 
 The styles are hand-written CSS, with no framework.
 The basic typography is inspired by [Pico CSS](https://picocss.com/).
+Code snippets use a custom, minimal color scheme
+inspired by [Tonsky’s take on syntax highlighting](https://tonsky.me/blog/syntax-highlighting/).
 The site ships zero client-side JavaScript.
 Light and dark modes follow your system preference.

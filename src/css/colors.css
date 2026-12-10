@@ -18,10 +18,13 @@
     --azure-400: #01aaff;
     --azure-500: #029ae8;
 
+    --blue-100: #d6f2ff;
     --blue-300: #9acaeb;
     --blue-400: #72b4e0;
+    --blue-500: #5dafec;
     --blue-600: #377ab8;
     --blue-700: #2b6cb0;
+    --blue-800: #005d7f;
 
     --teal-300: #8ec3d0;
     --teal-800: #2a4a52;
@@ -30,26 +33,22 @@
     --slate-100: #f4f6f8;
     --slate-200: #c8d6dc;
     --slate-300: #9aabb5;
-    --slate-400: #7e9aaa;
-    --slate-500: #6e8090;
     --slate-600: #5a6a72;
 
     --purple-200: #c4b8e3;
     --purple-300: #b0a0d6;
+    --purple-400: #d787cd;
     --purple-500: #7d6ba8;
-    --purple-600: #7b5ea7;
+    --purple-600: #9538bb;
     --purple-700: #6b5b95;
 
-    --green-300: #8cc88a;
-    --green-600: #4a8f3f;
+    --green-100: #ebfcd6;
+    --green-300: #85cd79;
+    --green-800: #315d00;
 
-    --red-300: #e8887c;
-    --red-600: #c44d3b;
-
-    --amber-200: #ebc078;
-    --amber-300: #dbb478;
-    --amber-500: #e09f3e;
-    --amber-700: #9e6a2f;
+    --yellow-100: #fffab4;
+    --yellow-300: #ffee6c;
+    --yellow-800: #6e6600;
 }
 
 /* Semantic tokens — light mode (default) */
