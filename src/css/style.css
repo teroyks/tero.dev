@@ -1,7 +1,9 @@
 /* Custom overrides on top of Pico CSS */
 
+/* content-box: the 65ch measure is the text width, padding goes outside it */
 body {
-    max-width: 70ch;
+    box-sizing: content-box;
+    max-width: 65ch;
     margin-inline: auto;
 }
 
@@ -16,18 +18,15 @@ h6 {
 }
 
 /* h2 and h3 should sit a bit closer to their body text */
-h2 {
-    margin-bottom: 0.5em;
-}
-
+h2,
 h3 {
-    margin-bottom: 0.4em;
+    margin-block: 2em 0.6em;
 }
 
 /* post listing titles — smaller for index pages */
 article > h2 {
     font-size: 1.25em;
-    margin-bottom: 0.25em;
+    margin-block: 1em 0.25em;
 }
 
 /* underline color matches link color */
@@ -53,6 +52,8 @@ body > header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1rem;
+    margin-block-end: 2rem;
 }
 
 .site-brand {
@@ -68,5 +69,12 @@ body > header {
 
 /* post header — extra spacing below */
 main > header {
-    margin-bottom: 1rem;
+    margin-block-end: 1rem;
+}
+
+/* site footer — set apart from the content */
+body > footer {
+    margin-block-start: 3rem;
+    padding-block: 0.7rem;
+    border-block-start: 1px solid var(--border);
 }
