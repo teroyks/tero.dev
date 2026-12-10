@@ -24,7 +24,6 @@
     --blue-400: #72b4e0;
     --blue-600: #3b82c4;
     --blue-700: #2b6cb0;
-    --blue-800: #224e80;
 
     --teal-300: #8ec3d0;
     --teal-800: #2a4a52;
@@ -72,13 +71,8 @@
 
     --accent: var(--blue-600);
     --accent-hover: var(--blue-700);
-    --accent-focus: color-mix(in srgb, var(--blue-700) 25%, transparent);
     /* focus ring */
     --focus: var(--blue-700);
-    /* accent background is mainly for buttons, inputs, etc. */
-    --accent-bg: var(--blue-700);
-    --accent-bg-hover: var(--blue-800);
-    --accent-fg: var(--white);
 
     --link-visited: var(--purple-500);
     --link-visited-hover: var(--purple-700);
@@ -102,7 +96,6 @@
 
         --accent: var(--blue-400);
         --accent-hover: var(--blue-300);
-        --accent-focus: color-mix(in srgb, var(--blue-400) 25%, transparent);
         --focus: var(--blue-400);
 
         --link-visited: var(--purple-300);
