@@ -29,6 +29,30 @@ article > h2 {
     margin-block: 1em 0.25em;
 }
 
+/* post cards on the listing pages, with a faint layered shadow */
+article {
+    margin-block-end: 1rem;
+    padding: 1rem;
+    border-radius: 0.25rem;
+    background-color: var(--surface-raised);
+    box-shadow:
+        0.0145rem 0.029rem 0.174rem color-mix(in srgb, var(--shadow) 1.7%, transparent),
+        0.0335rem 0.067rem 0.402rem color-mix(in srgb, var(--shadow) 2.4%, transparent),
+        0.0625rem 0.125rem 0.75rem color-mix(in srgb, var(--shadow) 3%, transparent),
+        0.1125rem 0.225rem 1.35rem color-mix(in srgb, var(--shadow) 3.6%, transparent),
+        0.2085rem 0.417rem 2.502rem color-mix(in srgb, var(--shadow) 4.3%, transparent),
+        0.5rem 1rem 6rem color-mix(in srgb, var(--shadow) 6%, transparent),
+        0 0 0 0.0625rem color-mix(in srgb, var(--shadow) 1.5%, transparent);
+}
+
+article > :first-child {
+    margin-block-start: 0;
+}
+
+article > :last-child {
+    margin-block-end: 0;
+}
+
 /* underline color matches link color */
 a {
     text-decoration-color: currentColor;
