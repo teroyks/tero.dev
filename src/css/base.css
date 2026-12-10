@@ -1,7 +1,7 @@
 /* Base styles: reset, page setup and plain element defaults */
 
 :root {
-    --font-body: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+    --font-body: MonoLisaText, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
         "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji";
     --font-mono: MonoLisaCode, ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
         "Liberation Mono", monospace;
@@ -28,6 +28,8 @@ body {
     font-size: 1.125rem;
     /* 1.4–1.6 suits English; hyphenation-heavy languages need more */
     line-height: 1.6;
+    /* MonoLisa Text's chosen glyph styles and fractions, which browsers don't enable automatically */
+    font-feature-settings: "ss03" on, "ss13" on, "frac" on;
 }
 
 h1,
