@@ -1,9 +1,14 @@
 /* Site styles: layout, header, footer and post listings */
 
-/* content-box: the 60ch measure is the text width, padding goes outside it */
+/* the header spans the window; main and footer keep the text measure */
 body {
-    box-sizing: content-box;
-    max-width: 60ch;
+    padding-block: 0 1rem;
+    padding-inline: 0;
+}
+
+/* 60ch of text, with at least 1rem of space at the sides on narrow screens */
+body > :is(main, footer) {
+    max-inline-size: min(60ch, 100% - 2rem);
     margin-inline: auto;
 }
 
@@ -71,13 +76,42 @@ a:visited:hover {
     color: var(--link-visited-hover);
 }
 
-/* site header layout */
+/* site header: title and nav on the faded bottom edge of the banner photo */
 body > header {
+    position: relative;
+    /* keeps the banner behind the header text but in front of the page */
+    isolation: isolate;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: end;
     gap: 1rem;
-    margin-block-end: 2rem;
+    min-block-size: clamp(12.5rem, 25vw, 18.75rem);
+    padding-block: 0 0.75rem;
+    padding-inline: clamp(1rem, 3vw, 2rem);
+    margin-block-end: 1.5rem;
+    /* a halo in the page colour keeps the text readable where the photo shows through */
+    text-shadow: 0 0 0.5rem var(--surface), 0 0 1rem var(--surface);
+}
+
+.banner {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    /* the writing hand is right of centre; keep it in view on narrow screens */
+    object-position: 65% 50%;
+    /* fade into the page, so the header sits on plain background
+       (a mask only uses alpha, so the color here doesn't matter) */
+    mask-image: linear-gradient(to bottom, #000 40%, transparent);
+}
+
+/* the photo is bright; dim it so it doesn't glare on the dark page */
+@media (prefers-color-scheme: dark) {
+    .banner {
+        filter: brightness(0.6);
+    }
 }
 
 .site-brand {
@@ -86,7 +120,7 @@ body > header {
 
 .site-brand a {
     display: block;
-    font-size: 1.5rem;
+    font-size: 2rem;
     font-weight: bold;
     text-decoration: none;
 }

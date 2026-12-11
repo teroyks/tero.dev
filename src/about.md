@@ -10,3 +10,8 @@ More info to follow ... eventually.
 
 This site is very much a work in progress.
 We'll see about the actual progress.
+
+## Credits
+
+[Header photo](https://unsplash.com/photos/person-writing-on-white-paper-ftQrm7D1Rw0)
+by [Luke Southern](https://unsplash.com/@lukesouthern) on Unsplash.
